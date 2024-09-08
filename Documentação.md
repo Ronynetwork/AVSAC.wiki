@@ -14,3 +14,11 @@ No nível mais aprofundado, buscamos estabelecer um fluxo que, antes de disponib
 * <img align="center" alt= "Ngrok" src="https://img.shields.io/badge/Ngrok-1F1E37?style=for-the-badge&logo=ngrok&logoColor=white"/>: Tecnologia para criação de Webhooks necessária para intercomunicação entre containers e aplicações;
 * <img align="center" alt= "Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>: Linguagem utilizada na maioria dos scripts que foram desenvolvidos para cumprir as funções de retorno de análise a auto-correção de código;
 * **Biblioteca Requests :** Amplamente utilizada para capturar os logs e análise do SonarQube com os scripts realizados em python.
+* <img align="center" alt= "Ngnix" src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=black"/>: Tecnologia utilizada para a demonstração em HTML com uma aplicação WEB;
+
+# Arquitetura
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/7a9cf138-9720-4bee-9add-b16a592df018" alt="agoravai">
+</p>
+
+* **Descrição :** A arquitetura da imagem demonstra um pipeline de CI/CD integrado com SonarQube para análise de qualidade de código. O desenvolvedor realiza o commit do código (back-end ou front-end) em um repositório GitHub. O Jenkins CI/CD dispara a análise de qualidade do código através de um container Docker com o SonarQube. Dependendo da análise de scan e das políticas do Quality Gate, o código pode ser recusado ou aprovado. Caso aprovado, o projeto é colocado no ar usando uma imagem Nginx, completando o ciclo de deploy automatizado.
