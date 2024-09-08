@@ -44,5 +44,16 @@
 ![image](https://github.com/user-attachments/assets/61b89b2d-a2a3-415a-8b8d-739b9e59bb98)
 * Após adicionar precisa apenas realizar a instalação padrão `sudo apt install python3.10` 
 
-# Configurações básicas e avançadas
-# Links para recursos de download, scripts ou repositórios
+# Configurações iniciais
+## Configuração inicial do Jenkins
+1. **Primeiro Login :** <br>
+![image](https://github.com/user-attachments/assets/4386ade7-8d32-4843-8236-441add3de59f)
+* Link para verificar a [senha de admninistrador](https://www.jenkins.io/doc/book/installing/linux/#unlocking-jenkins).
+* Se atentar que a senha irá aparecer tanto quando iniciar pela primeira vez o Jenkins quanto se der o cat no arquivo, ela é **indispensável** para o login.
+
+2. **Criando Job :** <br>
+![image](https://github.com/user-attachments/assets/de5dfa30-1ebe-41f9-9c2a-ac35a7186a2d)
+* Clicar em "Nova Tarefa" e depois definir um nome para o projeto e definir como pipeline.
+* Após confirmar a criação, clique no nome dele e vá até configurar, lá você irá prosseguir para a parte de pipeline e seguir a configuração abaixo, trocando as credenciais dessa forma:
+![image](https://github.com/user-attachments/assets/61def61d-b906-4a9a-8a4e-df65277e5ed2)
+* Mais abaixo você deve selecionar o arquivo que vai realizar a construção das configurações do projeto, os chamados "Jenkinsfile", após isso, salve.
