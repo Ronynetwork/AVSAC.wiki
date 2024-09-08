@@ -22,3 +22,9 @@ No nível mais aprofundado, buscamos estabelecer um fluxo que, antes de disponib
 </p>
 
 * **Explicação :** A arquitetura da imagem demonstra um pipeline de CI/CD integrado com SonarQube para análise de qualidade de código. O desenvolvedor realiza o commit do código (back-end ou front-end) em um repositório GitHub. O Jenkins CI/CD dispara a análise de qualidade do código através de um container Docker com o SonarQube. Dependendo da análise de scan e das políticas do Quality Gate, o código pode ser recusado ou aprovado. Caso aprovado, o projeto é colocado no ar usando uma imagem Nginx, completando o ciclo de deploy automatizado.
+
+# Colaboradores
+
+* **[Felipe Sampaio](https://www.linkedin.com/in/felipedantas/) :** Orientador com grande conhecimento na área de Infraestutura e DevOps.
+* **[Ronyldo Oliveira](https://www.linkedin.com/in/ronyldo-oliveira/) :** Desenvolvedor com experiência na área de Infraestrutura e entusiasta em DevOps;
+* **[Sara Maria](https://www.linkedin.com/in/sara-maria-seguranca/) :** Desenvolvedora com experiência na área de Segurança e entusiasta em DevOps;
