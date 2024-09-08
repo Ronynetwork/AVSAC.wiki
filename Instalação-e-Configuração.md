@@ -40,6 +40,9 @@
 **Obs :** A tecnologia foi utilizada apenas para gerenciamento de Webhook, se já possuir DNS pode utilizá-lo como webhook normalmente sem necessidade dessa instalação.
 
 ## Instalação do Python
+1. Adicionar o repositório do Python: <br>
+![image](https://github.com/user-attachments/assets/61b89b2d-a2a3-415a-8b8d-739b9e59bb98)
+* Após adicionar precisa apenas realizar a instalação padrão `sudo apt install python3.10` 
 
 # Configurações básicas e avançadas
 # Links para recursos de download, scripts ou repositórios
