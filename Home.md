@@ -1,4 +1,6 @@
-# 🔍 AVSAC- Análise de Vulnerabilidades e Segurança Aplicada ao Código
+<h1 align= 'center'>
+ # 🔍 AVSAC- Análise de Vulnerabilidades e Segurança Aplicada ao Código
+</h1>
 
 ## **Bem-vindo(a) ao Wiki do Projeto**
 
