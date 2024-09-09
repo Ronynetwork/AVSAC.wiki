@@ -91,6 +91,16 @@ Acesse o caminho "Gerenciar Jenkins > Plugins > Disponíveis" e instale os segui
 
 * Inserção do Jenkins no grupo Docker com o comando `sudo usermod -aG docker jenkins` e concessão de permissões de root executando `sudo visudo`, necessário para execução de comandos sudo sem autenticação. Insira o comando abaixo no **visudo:**  <br>
 ![image](https://github.com/user-attachments/assets/ba8285bb-6cdf-4677-94ad-e2c0b449091c)
+4. **Configurando Webhook :**
+* No Terminal: Execute `ngrok http <sua url>` e copie a url que será fornecida com forwarding. <br> 
+![image](https://github.com/user-attachments/assets/5f604756-0aaf-4e52-989a-b24d949414cf)
+
+* No GitHub: Projeto > Settings > Webhooks. Defina um nome, insira a url copiada da execução do Ngrok e adicione "/github-webhook/". Siga a configuração abaixo. <br>
+![image](https://github.com/user-attachments/assets/fc3af520-775c-4537-9689-db6a07c462bb)
+
+* No SonarQube: Projeto > Project Settings > Webhooks > Create. Defina um nome, insira a url copiada da execução do Ngrok e adicione "/sonarqube-webhook/". <br>
+![image](https://github.com/user-attachments/assets/440e0e36-749d-46ea-a9fb-888a950e4012)
+**Obs :** Esta etapa é opicional, caso ja possua webhook de outra ferramenta pode desconsiderar.
 
 # Recomendado para execução
 ## Recomendamos fortemente a utilização do clone de nossa pipeline para a construção. Os únicos pontos a serem alterados são:
