@@ -53,7 +53,7 @@ Nosso fluxo de trabalho integra segurança como parte essencial do processo de d
 
 ### **Recursos Adicionais**
 
-- [Guia de Automação com Jenkins](#)
+- [Documentação](#)
 - [Documentação de Integração SonarQube](#)
 - [Boas Práticas de Segurança no Desenvolvimento](#)
 - [Configuração da Infraestrutura como Código](#)
