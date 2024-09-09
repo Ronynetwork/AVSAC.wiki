@@ -55,7 +55,7 @@ Nosso fluxo de trabalho integra segurança como parte essencial do processo de d
 
 ### **Recursos Adicionais**
 
-- [Documentação](#Documentação)
+- [Documentação](https://github.com/Ronynetwork/AVSAC/wiki/Documenta%C3%A7%C3%A3o)
 - [Documentação de Integração SonarQube](#)
 - [Boas Práticas de Segurança no Desenvolvimento](#)
 - [Configuração da Infraestrutura como Código](#)
