@@ -32,9 +32,10 @@
 
 ## Instalação do Ngrok (Opcional)
 1. **Criar conta no [Ngrok](https://dashboard.ngrok.com/signup).**
-2. **Instalação após login:**  
-   ![image](https://github.com/user-attachments/assets/71cda4b0-27c3-445a-b5e2-7af42b8ef362)  
-   * Link de instalação [Ngrok install](https://dashboard.ngrok.com/get-started/setup/linux).
+2. **Instalação após login:** <br>
+![image](https://github.com/user-attachments/assets/64542447-7600-446d-a6bc-a4c032099106)
+* Após instalação bem sucedida, adicione seu token e realize o teste com algum IP ou DNS.
+* Link de instalação [Ngrok install](https://dashboard.ngrok.com/get-started/setup/linux).
 
 **Obs:** A tecnologia foi utilizada apenas para gerenciamento de Webhook. Se já possuir DNS, pode utilizá-lo como webhook normalmente, sem necessidade dessa instalação.
 
